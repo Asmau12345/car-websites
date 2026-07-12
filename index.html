@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redline Auto — Performance Dealership</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <a href="#top" class="mark"><span class="dot"></span>REDLINE</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">Menu</button>
+    <nav id="siteNav">
+        <a href="#inventory">Inventory</a>
+        <a href="#why">Why Us</a>
+        <a href="#testdrive" class="cta">Book Test Drive</a>
+    </nav>
+</header>
+
+<main id="top">
+
+    <section class="hero">
+        <div class="hero-inner">
+            <p class="eyebrow">Performance Dealership</p>
+            <h1>Drive what<br>you were <span>built for</span></h1>
+            <p>Curated performance and muscle inventory, certified and inspected, with financing built for people who actually want to drive.</p>
+            <div class="hero-ctas">
+                <a href="#inventory" class="btn btn-solid">View Inventory</a>
+                <a href="#testdrive" class="btn btn-outline">Book Test Drive</a>
+            </div>
+        </div>
+        <svg class="gauge" viewBox="0 0 150 150" aria-hidden="true">
+            <circle class="track" cx="75" cy="75" r="55"/>
+            <circle class="fill" cx="75" cy="75" r="55"/>
+            <text x="75" y="80" text-anchor="middle">7.2K</text>
+            <text class="glabel" x="75" y="98" text-anchor="middle">RPM REDLINE</text>
+        </svg>
+        <div class="hero-edge"></div>
+    </section>
+
+    <section class="inventory" id="inventory">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Current Lineup</p>
+                    <h2>This Week's Inventory</h2>
+                </div>
+                <p>Four hand-picked units, fully inspected, ready for a test drive today.</p>
+            </div>
+
+            <div class="grid">
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">Certified</span>
+                        <img src="https://images.unsplash.com/photo-1571290130194-08c1cf854980?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Brown Ford Mustang Shelby coupe" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Shelby GT500</h3>
+                        <p class="price">$68,900</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">760</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">3.3s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">180</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">Low Miles</span>
+                        <img src="https://images.unsplash.com/photo-1517672651691-24622a91b550?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Red performance sedan on the street" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Apex Sedan RS</h3>
+                        <p class="price">$54,200</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">450</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">3.9s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">165</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">Fresh Trade</span>
+                        <img src="https://images.unsplash.com/photo-1774726955183-eb82931ab117?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Dark muscle car parked on a dirt road at dusk" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Ridgeline Muscle Coupe</h3>
+                        <p class="price">$42,750</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">500</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">4.1s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">155</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">New Arrival</span>
+                        <img src="https://images.unsplash.com/photo-1565452913303-4baaaed65aa8?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Teal sport coupe outside a storefront" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Vantage Sport Coupe</h3>
+                        <p class="price">$61,400</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">380</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">4.5s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">158</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">Manager's Pick</span>
+                        <img src="https://images.unsplash.com/photo-1668037069509-ba4c569475b1?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Black performance car parked in a garage" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Onyx Track Special</h3>
+                        <p class="price">$71,300</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">640</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">3.5s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">172</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-photo">
+                        <span class="car-tag">Just Listed</span>
+                        <img src="https://images.unsplash.com/photo-1610684003787-d6a8c36b8547?fm=jpg&q=70&w=1200&auto=format&fit=crop" alt="Silver car parked on the sidewalk at night" loading="lazy">
+                    </div>
+                    <div class="car-body">
+                        <h3>Silverline GT</h3>
+                        <p class="price">$49,600</p>
+                        <div class="specs">
+                            <div class="spec"><span class="val">410</span><span class="lbl">HP</span></div>
+                            <div class="spec"><span class="val">4.2s</span><span class="lbl">0–60</span></div>
+                            <div class="spec"><span class="val">159</span><span class="lbl">Top MPH</span></div>
+                        </div>
+                        <a href="#testdrive" class="btn btn-solid">Book Test Drive</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner">
+        <div class="wrap">
+            <div class="stats">
+                <div class="stat"><span class="num">17</span><span class="lbl">Years in Business</span></div>
+                <div class="stat"><span class="num">3,400+</span><span class="lbl">Cars Delivered</span></div>
+                <div class="stat"><span class="num">4.9★</span><span class="lbl">Average Rating</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why" id="why">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Why Redline</p>
+                    <h2>Built around the drive</h2>
+                </div>
+            </div>
+            <div class="why-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:1.6rem;">
+                <div class="why-card">
+                    <span class="idx">01</span>
+                    <h3>150-Point Inspection</h3>
+                    <p>Every car is inspected bumper to bumper before it hits the lot — no exceptions.</p>
+                </div>
+                <div class="why-card">
+                    <span class="idx">02</span>
+                    <h3>Flexible Financing</h3>
+                    <p>In-house financing for every credit range, with same-day approval most days.</p>
+                </div>
+                <div class="why-card">
+                    <span class="idx">03</span>
+                    <h3>Real Trade Value</h3>
+                    <p>We appraise your trade the same day, against live market data, not a lowball guess.</p>
+                </div>
+                <div class="why-card">
+                    <span class="idx">04</span>
+                    <h3>12-Month Warranty</h3>
+                    <p>Every vehicle leaves with a powertrain warranty, no fine print, no upsell.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testdrive" id="testdrive">
+        <div class="wrap">
+            <div>
+                <p class="eyebrow">Book a Test Drive</p>
+                <h2>Get behind the wheel</h2>
+                <p style="color:var(--dim); max-width:44ch; margin:1rem 0 2rem;">Pick a car and a time — we'll have it pulled up front and ready when you arrive.</p>
+                <form id="testDriveForm">
+                    <div class="form-row">
+                        <div>
+                            <label for="tname">Name</label>
+                            <input id="tname" type="text" placeholder="Your full name" required>
+                        </div>
+                        <div>
+                            <label for="tphone">Phone</label>
+                            <input id="tphone" type="tel" placeholder="(215) 555-0134" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label for="tcar">Vehicle</label>
+                            <select id="tcar" required>
+                                <option value="">Select a car</option>
+                                <option>Shelby GT500</option>
+                                <option>Apex Sedan RS</option>
+                                <option>Ridgeline Muscle Coupe</option>
+                                <option>Vantage Sport Coupe</option>
+                                <option>Onyx Track Special</option>
+                                <option>Silverline GT</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="tdate">Preferred Date</label>
+                            <input id="tdate" type="date" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="tnotes">Notes</label>
+                        <textarea id="tnotes" rows="3" placeholder="Anything we should know before you arrive?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Request Test Drive</button>
+                    <p class="confirm-msg" id="confirmMsg">Request received — we'll confirm by phone shortly.</p>
+                </form>
+            </div>
+
+            <div>
+                <div class="info-block">
+                    <h4>Hours</h4>
+                    <div class="hours-row"><span>Monday – Friday</span><span>9:00 AM – 8:00 PM</span></div>
+                    <div class="hours-row"><span>Saturday</span><span>9:00 AM – 6:00 PM</span></div>
+                    <div class="hours-row"><span>Sunday</span><span>11:00 AM – 5:00 PM</span></div>
+                    <div class="addr">
+                        <strong>Redline Auto</strong>
+                        1180 Industrial Parkway<br>
+                        Philadelphia, PA 19148<br>
+                        (215) 555-0134
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <a href="#top" class="mark"><span class="dot"></span>REDLINE</a>
+    <div class="social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Email">Email</a>
+    </div>
+    <p class="credit">© 2026 Redline Auto. 1180 Industrial Parkway, Philadelphia.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
